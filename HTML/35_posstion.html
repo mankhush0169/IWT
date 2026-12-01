@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+.tile {
+  background: #adf0f5;
+  height: 200px;
+  margin: 20px;
+}
+
+.pop {
+  background: #985fb1;
+  height: 200px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.abc{
+    background: rgb(197, 127, 31);
+    height: 200px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  background-color: #0d474b;
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  display: grid;
+  /*place-content: center;*/
+}
+
+.box {
+    position: relative;
+    top: 30px;
+    left: 60px;
+}
+
+.card { 
+    position: relative;
+    left: 50px; 
+}
+
+.badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+}
+
+.xyz 
+{
+    position: fixed;
+    top: 500px;
+    left: 0;
+    right: 0;
+}
+
+.a { z-index: 1; }
+.b { z-index: 2; }
+.c { z-index: -1; }
+
+
+
+
+</style>  
+</head>
+<body>
+<section>
+  <div class="tile"></div>
+  <div class="tile sticky ">I am going to be sticky when you scroll</div>
+  <div class="tile"></div>
+  <div class="pop xyz"></div>
+  <div class="tile"></div>
+  <div class="abc box"></div>
+  <div class="tile"></div>
+  <div class="tile"></div>
+  <div class="tile"></div>
+  <div class="tile"></div>
+  <div class="tile"></div>
+  <div class="tile"></div>
+  <div class="tile"></div>
+  <div class="tile"></div>
+</section>
+</body>
+</html>

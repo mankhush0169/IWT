@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+         .container {
+            display: flex;
+            background-color: rgba(173, 195, 244, 0.567);
+            flex-direction:row;
+        } 
+
+        /* .flex-container{
+            display: flex;
+            height: 60px;
+            flex-wrap: wrap;
+            background-color: rgba(234, 241, 111, 0.918);
+            align-content: space-between;
+            flex-direction:row;
+        } */
+
+        .box {
+            background-color: rgba(70, 130, 180, 0.8);
+            color: white;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        .order-1 { order: 1; }
+        .order-2 { order: 2; }
+        .order-3 { order: 3; }
+        .order-4 { order: 4; }
+
+        .flex-grow-1 { flex-grow:1; }
+        .flex-grow-2 { flex-grow:4; }
+        .flex-grow-6 { flex-grow:16; } 
+
+        @media (max-width:768px){
+            .container{ 
+                flex-direction:column; 
+            }
+        }
+    </style>  
+</head>
+<body>
+    <div class="container">
+        <div class="box order-3">First Object</div>
+        <div class="box order-2">Second Object</div>
+        <div class="box order-4">Third Object</div>
+        <div class="box order-1">Fourth Object</div>
+    </div>
+ 
+    <br><br>
+    <div class="container">
+        <div class="box flex-grow-1">1</div>
+        <div class="box flex-grow-2">2</div>
+        <div class="box flex-grow-6">3</div>
+    </div>
+<br><br>
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box flex-shrink-0">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+        <div class="box">7</div>
+        <div class="box">8</div>
+        <div class="box">9</div>
+        <div class="box">10</div>
+    </div> 
+
+</body>
+</html>

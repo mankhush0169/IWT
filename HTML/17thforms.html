@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Enquiry Form</title>
+</head>
+<body>
+    <form action="/submit" method="post">
+        <level for ="Username"> Enter User Name</level>
+        <input type="text" name="Username" value="Mankhush" ><br><br>
+            <lable for ="passkey">Enter password</lable>
+            <input type="password" name="passkey"><br><br>
+
+                <fieldset>
+                <legend>Select Gender</legend>
+                Male<input type="radio" name="Gender">
+                Female<input type="radio" name="Gender">
+                Transgender<input type="radio" name="Gender"><br>
+                <fieldset>
+
+                <select>
+                    <optgroup labble="left_section">
+                        <option>Mankhush</option>
+                        <option>Ankit</option>
+                        </optgroup>
+
+                        <optgroup label="center_section">
+                            <option>Anshu</option>
+                            <option>Avinash</option>
+                       </optgroup>
+
+                       <optgroup label="RightSection">
+                        <option>Aman</option>
+                        <option>Ranjeet</option>
+                       </optgroup>
+                </select><br>
+                
+
+                <textarea rows="7" cols="50" style="resize:none;"disabled>User is not allowed to make change </textarea>
+                <br><br>
+                <input type="number" value="5">
+                <input type="hidden"></input><br>
+                <label>Upload your profile picture</label>
+            
+                <input type="file=" name="file" id="profile.pic" accept="pdf"> <br><br>
+
+
+                
+    </form>
+    </body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+        .container {
+            display:flex; /* inline-flex; */
+            background-color: rgba(173, 195, 244, 0.567);
+            flex-direction:row; /* row; */
+        }
+
+         .box {
+            background-color: rgba(70, 130, 180, 0.8);
+            color: white;
+            padding: 5px;
+            margin: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .container{
+                flex-direction: column;
+            }
+            body{
+                background-color:red;
+            }
+            
+        }
+    </style>
+    </head>
+    <body>
+        <div class="container">
+        <div class="box">First Object</div>
+        <div class="box">Second Object</div>
+        <div class="box">Third Object</div>
+        <div class="box">Fourth Object</div>
+        <div class="box">Fifth Object</div>
+        <div class="box">Sixth Object</div>
+        <div class="box">Seventh Object</div>
+        <div class="box">Eighth Object</div>
+    </div>
+
+    </body>
+    </html>

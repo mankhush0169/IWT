@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Practice Page</title>
+    </head>
+    <body>
+        <form>
+        <div>
+            <label for="name">Fill in your name:</label>
+            <input type="text" id="name" name="name" />
+        </div>
+        <div>
+            <label for="age">Enter your age:</label>
+            <input type="text" id="age" name="age" />
+        </div>
+        <div>
+            <label for="mood">Choose your mood:</label>
+            <select id="mood" name="mood">
+              <option>Happy</option>
+              <option>Sad</option>
+              <option>Angry</option>
+             <option>Worried</option>
+            </select>
+        </div>
+
+        <fieldset>
+            <legend>Preferred Contact Method</legend>
+            <label><input type="radio" name="contact" value="email"> Email</label>
+            <label><input type="radio" name="contact" value="phone"> Phone</label>
+        </fieldset>
+
+          <input list="browsers">
+            <datalist id="browsers">
+                <option value="Chrome">
+                <option value="Firefox">
+                <option value="Edge">
+            </datalist>
+        <label for="country">Country</label>
+        <select id="country" name="country">
+            <option value="jp">Japan</option>
+            <option value="in" selected>India</option>
+            <option value="us">United States</option>
+        </select>
+
+        <label for="msg">Message</label>
+        <textarea id="msg" name="msg" rows="4" cols="40" style="resize:none" disabled>Cannot change the values</textarea>
+        
+        <select name="course" required>
+            <optgroup label="Engineering">
+            <option value="CSE" selected>Computer Science</option>  <option value="ECE">Electronics</option>
+        </optgroup></select>
+        
+        <audio src="Mera_Mann_Kehne_Laga.mp3" controls autoplay muted> </audio>
+
+        <video controls width="400" height="200">
+            <source src="Matar.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </form>
+    </body>
+</html>

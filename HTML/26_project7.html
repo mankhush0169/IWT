@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #111;
+        }
+
+        form {
+            background-color: white;
+            width: 350px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 9px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="get">
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="John Doe"
+               minlength="3" maxlength="20"
+               required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email"
+               placeholder="example@college.com"
+               required>
+
+        <label for="phone">Phone no.:</label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="XXXXXXXXXX"
+               pattern="[0-9]{10}"
+               maxlength="10"
+               title="Enter exactly 10 digits"
+               required>
+
+        <label for="age">Age (Must be between 17 and 35):</label>
+        <input type="number" id="age" name="age"
+               placeholder="18"
+               min="17" max="35"
+               required>
+
+        <label for="studentid">Student ID (Format: STU-12345):</label>
+        <input type="text" id="studentid" name="studentid"
+               placeholder="STU-12345"
+               pattern="STU-[0-9]{5}"
+               title="Enter ID in format STU-12345"
+               required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</body>
+</html>

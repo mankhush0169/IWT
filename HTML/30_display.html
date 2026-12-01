@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display: Contents and List-Item</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f6fa;
+            color: #172554;
+        }
+
+        h1 {
+            color: #1d4ed8;
+        }
+
+        .demo {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(87, 22, 22, 0.082);
+        }
+
+        /* Example 1: display: contents */
+        .wrapper {
+            display: contents;
+        }
+
+        .child {
+            background-color: #255eaa;
+            padding: 12px;
+            margin: 8px;
+            border-left: 15px solid #e68c59;
+        }
+
+        /* Example 2: display: list-item */
+        .step {
+            display: list-item;
+            list-style: square inside;
+            background-color: #338b52;
+            padding: 12px;
+            margin: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Display Property Examples</h1>
+
+    <section class="demo">
+        <h2>1. display: contents</h2>
+
+        <p>
+            The wrapper has no separate layout box.
+            Its children appear directly in the surrounding layout.
+        </p>
+
+        <div class="wrapper">
+            <div class="child">Child element 1</div>
+            <div class="child">Child element 2</div>
+        </div>
+
+        <p>
+            This paragraph is outside the wrapper.
+        </p>
+    </section>
+
+    <section class="demo">
+        <h2>2. display: list-item</h2>
+
+        <p>
+            These div elements display square bullet markers,
+            even though they are not li elements.
+        </p>
+
+        <div class="step">Step 1: Open the website.</div>
+        <div class="step">Step 2: Enter your login details.</div>
+        <div class="step">Step 3: Click the Submit button.</div>
+    </section>
+
+</body>
+</html>

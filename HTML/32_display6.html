@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* 1. Define the Parent Flex Container */
+.flex-container {
+  display: flex;            /* Activates Flexbox layout */
+  flex-direction: row;      /* Places items horizontally side-by-side (default) */
+  gap: 15px;                /* Creates explicit spacing between elements */
+  background-color: #4d4a4ac4;
+  padding: 10px;
+}
+
+.test {
+  display: flex;            /* Activates Flexbox layout */
+  flex-direction: column;      /* Places items vertically stacked */
+  gap: 15px;                /* Creates explicit spacing between elements */
+  background-color: #9fdf92c4;
+  padding: 10px;
+}
+
+/* Base style for all direct child items */
+.item {
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* 2. Define sizing behaviors using the shorthand 'flex' property */
+.box-1 {
+  background-color: #3498db;
+  flex: 1;                  /* Grows evenly to fill space */
+}
+
+.box-2 {
+  background-color: #e74c3c;
+  flex: 2;                  /* Grows at twice the rate of Box 1 and Box 3 */
+}
+
+.box-3 {
+  background-color: #2ecc71;
+  flex: 1;                  /* Grows evenly to fill space */
+}
+
+</style>
+</head>
+<body>
+  <h2>Horizontal Flex Container</h2>
+
+<div class="flex-container">
+  <div class="item box-1">Box 1 (flex: 1)</div>
+  <div class="item box-2">Box 2 (flex: 2)</div>
+  <div class="item box-3">Box 3 (flex: 1)</div>
+</div>
+
+<br><br>
+<h2>Vertical Flex Container</h2>
+<div class="test">
+  <div class="item box-1">Box 1 (flex: 1)</div>
+  <div class="item box-2">Box 2 (flex: 2)</div>
+  <div class="item box-3">Box 3 (flex: 1)</div>
+</div>
+
+</body>
+</html>
